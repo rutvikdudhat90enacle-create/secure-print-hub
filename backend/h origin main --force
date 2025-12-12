@@ -1,0 +1,41 @@
+[33mcommit 0de8db64c760a01c4792ebd14312818306bc8417[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: rutvikdudhat90enacle-create <rutvikdudhat90enacle@gmail.com>
+Date:   Fri Dec 12 10:54:53 2025 +0530
+
+    Remove .env from tracking
+
+ .env       | 8 [31m--------[m
+ .gitignore | 1 [32m+[m
+ 2 files changed, 1 insertion(+), 8 deletions(-)
+
+[33mcommit 3af3b4169864255f3e3a6a447eb4fd5e8e174822[m
+Author: rutvikdudhat90enacle-create <rutvikdudhat90enacle@gmail.com>
+Date:   Fri Dec 12 10:53:09 2025 +0530
+
+    first commit
+
+ .env                         |    8 [32m+[m
+ README.md                    |    1 [32m+[m
+ package-lock.json            | 5040 [32m++++++++++++++++++++++++++++++++++++++++++[m
+ package.json                 |   28 [32m+[m
+ queues/outputPdfQueue.js     |   30 [32m+[m
+ src/index.js                 |   88 [32m+[m
+ src/middleware/auth.js       |   77 [32m+[m
+ src/middleware/ipSecurity.js |  135 [32m++[m
+ src/models/BlockedIp.js      |   54 [32m+[m
+ src/models/Document.js       |   18 [32m+[m
+ src/models/DocumentAccess.js |   17 [32m+[m
+ src/models/DocumentJobs.js   |   42 [32m+[m
+ src/models/PrintLog.js       |   15 [32m+[m
+ src/models/Session.js        |   88 [32m+[m
+ src/models/User.js           |  138 [32m++[m
+ src/pdf/generateOutputPdf.js |  163 [32m++[m
+ src/routes/admin.js          |  352 [32m+++[m
+ src/routes/adminUsers.js     |  321 [32m+++[m
+ src/routes/auth.js           |  153 [32m++[m
+ src/routes/docs.js           |  261 [32m+++[m
+ src/routes/pdfRoutes.js      |  138 [32m++[m
+ src/routes/security.js       |  273 [32m+++[m
+ src/services/s3.js           |   37 [32m+[m
+ workers/pdfWorker.js         |  313 [32m+++[m
+ 24 files changed, 7790 insertions(+)
